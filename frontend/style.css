@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, system-ui, -apple-system, sans-serif;
+    background-color: #F3E8FF;
+    padding: 20px;
+    color: #333333;
+}
+
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+}
+
+form {
+    background-color: #FFFFFF;
+    max-width: 500px;
+    margin: auto;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #D8B4FE;
+}
+
+input,
+select,
+textarea {
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background-color: #fafafa;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #000000;
+    box-shadow: 0 0 0 3px rgba(105, 65, 65, 0.1);
+    background-color: #ffffff;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+button {
+    padding: 12px;
+    background-color: #9658cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #222222;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+#message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#complaintList {
+    max-width: 500px;
+    margin: 20px auto 0 auto;
+}
+
+.complaint {
+    background-color: white;
+    padding: 15px 18px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border-left: 4px solid #000000;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.complaint:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    form {
+        width: 90%;
+        padding: 18px;
+    }
+
+    #complaintList {
+        width: 90%;
+    }
+}

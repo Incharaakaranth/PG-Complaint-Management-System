@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>PG Complaint Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>PG Complaint Management</h1>
+
+    <form id="myForm">
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Room Number</label>
+        <input type="text" id="room" placeholder="Enter room number" required>
+
+        <label>Category</label>
+
+        <select id="category">
+
+            <option value="">Select category</option>
+
+            <option>Electricity</option>
+            <option>Water</option>
+            <option>Internet</option>
+            <option>Plumbing</option>
+            <option>Housekeeping</option>
+
+        </select>
+
+
+        <label>Description</label>
+
+        <textarea
+            id="description"
+            placeholder="Describe your complaint" ></textarea>
+        </textarea>
+
+
+        <button type="submit">
+            Submit Complaint
+        </button>
+
+    </form>
+
+
+    <p id="message"></p>
+
+
+    <h2>Complaints</h2>
+
+    <div id="complaintList"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
