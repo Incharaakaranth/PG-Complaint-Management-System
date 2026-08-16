@@ -24,7 +24,7 @@ form.addEventListener("submit", function(event) {
         <p><strong>Room:</strong> ${room}</p>
         <p><strong>Category:</strong> ${category}</p>
         <p><strong>Description:</strong> ${description}</p>
-        <button type="button" class="delete-btn" style="background-color: #e53e3e; margin-top: 10px;">Delete</button>
+        <button type="button" class="delete-btn" >Delete</button>
     `;
 
     // 3. Add delete functionality to the button
