@@ -14,11 +14,11 @@ form.addEventListener("submit", function(event) {
         return;
     }
 
-    // 1. Create a container for the new complaint
+
     const card = document.createElement("div");
     card.classList.add("complaint");
 
-    // 2. Insert complaint content and a delete button
+
     card.innerHTML = `
         <p><strong>Name:</strong> ${name}</p>
         <p><strong>Room:</strong> ${room}</p>
@@ -27,13 +27,12 @@ form.addEventListener("submit", function(event) {
         <button type="button" class="delete-btn" >Delete</button>
     `;
 
-    // 3. Add delete functionality to the button
+  
     const deleteBtn = card.querySelector(".delete-btn");
     deleteBtn.addEventListener("click", function() {
         card.remove();
     });
 
-    // 4. Append card to the complaint list container
     complaintList.appendChild(card);
 
     document.querySelector("#message").textContent = "Complaint submitted successfully!";
