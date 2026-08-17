@@ -1,0 +1,85 @@
+PRAGMA foreign_keys=ON;
+
+DROP TABLE IF EXISTS complaints;
+
+
+CREATE TABLE complaints (
+
+    complaint_id INTEGER PRIMARY KEY,
+
+    resident_name TEXT NOT NULL,
+
+    room_number TEXT NOT NULL,
+
+    category TEXT NOT NULL,
+
+    description TEXT NOT NULL,
+
+    status TEXT NOT NULL DEFAULT 'PENDING'
+
+);
+
+
+SELECT name
+FROM sqlite_master
+WHERE type='table';
+
+
+INSERT INTO complaints(
+    complaint_id,
+    resident_name,
+    room_number,
+    category,
+    description,
+    status
+)
+VALUES(
+    1,
+    'Riya',
+    '205',
+    'Internet',
+    'WiFi is not working',
+    'PENDING'
+);
+
+
+INSERT INTO complaints(
+    complaint_id,
+    resident_name,
+    room_number,
+    category,
+    description,
+    status
+)
+VALUES(
+    2,
+    'Rahul',
+    '101',
+    'Electricity',
+    'Fan is not working',
+    'PENDING'
+);
+
+
+SELECT * FROM complaints;
+
+
+UPDATE complaints
+
+SET status='RESOLVED'
+
+WHERE complaint_id=1;
+
+
+SELECT *
+FROM complaints
+WHERE complaint_id=1;
+
+
+DELETE FROM complaints
+
+WHERE complaint_id=2;
+
+
+SELECT *
+FROM complaints;
